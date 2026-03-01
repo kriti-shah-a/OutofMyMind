@@ -1,0 +1,229 @@
+.photoLab {
+  margin: 16px 0;
+  padding: 16px;
+  background: var(--blush);
+  border: 4px solid var(--bold-red);
+  box-shadow: 4px 4px 0 var(--paper);
+}
+
+.photoLab.compact .controls {
+  display: none;
+}
+
+.polaroidFrame {
+  position: relative;
+  width: 100%;
+  max-width: 220px;
+  padding: 8px 8px 32px;
+  background: var(--paper);
+  border: 4px solid var(--bold-red);
+  box-shadow: 4px 4px 0 var(--blush);
+  margin-bottom: 12px;
+}
+
+.photoWrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: var(--paper-dark);
+}
+
+.photoImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.tintOverlay {
+  position: absolute;
+  inset: 0;
+  background: var(--tint, #F897A8);
+  opacity: var(--tint-opacity, 0.3);
+  pointer-events: none;
+}
+
+.duotoneOverlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.photoPlaceholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.addPhotoBtn {
+  padding: 6px 12px;
+  background: var(--bubblegum);
+  border: 2px solid var(--bold-red);
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.stickerLabel {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  padding: 2px 8px;
+  background: var(--bubblegum);
+  border: 2px solid var(--bold-red);
+  font-family: var(--font-pixel);
+  font-size: 0.35rem;
+  transform: rotate(-5deg);
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.controlRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.controlRow label {
+  min-width: 80px;
+  font-size: 0.95rem;
+}
+
+.controlRow input[type="color"] {
+  width: 36px;
+  height: 28px;
+  border: 2px solid var(--bold-red);
+  cursor: pointer;
+}
+
+.controlRow input[type="range"] {
+  flex: 1;
+  min-width: 80px;
+}
+
+.choosePhotoBtn {
+  padding: 8px 16px;
+  background: var(--paper);
+  border: 4px solid var(--bold-red);
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.pickerOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.pickerModal {
+  background: var(--paper);
+  border: 4px solid var(--bold-red);
+  padding: 24px;
+  max-width: 400px;
+  width: 100%;
+  box-shadow: 8px 8px 0 var(--blush);
+}
+
+.pickerModal h4 {
+  margin: 0 0 12px;
+  font-size: 0.55rem;
+}
+
+.pickerModal p {
+  margin: 0 0 12px;
+  font-size: 1rem;
+}
+
+.placeholderGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.placeholderBtn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px;
+  border: 4px solid var(--blush);
+  background: var(--paper);
+  cursor: pointer;
+}
+
+.placeholderBtn img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  margin-bottom: 6px;
+}
+
+.placeholderBtn span {
+  font-size: 0.9rem;
+}
+
+.uploadLabel {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.uploadLabel input {
+  margin-left: 8px;
+}
+
+.pickerClose {
+  padding: 8px 16px;
+  background: var(--paper);
+  border: 4px solid var(--blush);
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .photoLab {
+    padding: 18px;
+  }
+
+  .controlRow label {
+    font-size: 2.2rem;
+  }
+
+  .choosePhotoBtn,
+  .addPhotoBtn {
+    font-size: 2.2rem;
+    padding: 10px 16px;
+  }
+
+  .pickerModal h4 {
+    font-size: 1.1rem;
+  }
+
+  .pickerModal p {
+    font-size: 2.2rem;
+  }
+
+  .placeholderBtn span {
+    font-size: 2rem;
+  }
+
+  .uploadLabel {
+    font-size: 2.2rem;
+  }
+}

@@ -1,0 +1,79 @@
+.page {
+  min-height: 100vh;
+  background: var(--paper);
+  background-image:
+    linear-gradient(rgba(232, 160, 168, 0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(232, 160, 168, 0.1) 1px, transparent 1px);
+  background-size: 16px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  text-align: center;
+}
+
+.hero {
+  margin-bottom: 24px;
+}
+
+.heroCard {
+  position: relative;
+  padding: 40px 32px;
+  background: var(--paper);
+  border: 4px solid var(--bold-red);
+  box-shadow: 8px 8px 0 var(--blush), 12px 12px 0 rgba(205, 42, 43, 0.2);
+  max-width: 360px;
+}
+
+.heroIcon {
+  color: var(--bubblegum);
+  margin-bottom: 16px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.title {
+  font-family: var(--font-pixel);
+  font-size: clamp(0.5rem, 3vw, 0.65rem);
+  line-height: 1.8;
+  color: var(--bold-red);
+  margin: 0 0 12px;
+}
+
+.tagline {
+  font-family: var(--font-body);
+  font-size: 1.2rem;
+  color: #555;
+  margin: 0;
+}
+
+.sub {
+  font-size: 1.1rem;
+  color: #666;
+  margin: 0 0 32px;
+  max-width: 320px;
+}
+
+.ctaWrap {
+  display: flex;
+  justify-content: center;
+}
+
+.cta {
+  display: inline-block;
+  padding: 14px 28px;
+  background: var(--bubblegum);
+  border: 4px solid var(--bold-red);
+  color: #333;
+  font-family: var(--font-body);
+  font-size: 1.3rem;
+  box-shadow: 4px 4px 0 var(--blush);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 6px 6px 0 var(--blush);
+}

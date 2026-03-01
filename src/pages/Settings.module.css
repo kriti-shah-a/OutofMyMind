@@ -1,0 +1,93 @@
+.page {
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.page h1 {
+  margin: 0 0 24px;
+}
+
+.card {
+  position: relative;
+  padding: 24px;
+  background: var(--paper);
+  border: 4px solid var(--bold-red);
+  box-shadow: 4px 4px 0 var(--blush);
+  margin-bottom: 20px;
+}
+
+.card h2 {
+  margin: 0 0 12px;
+  font-size: 0.55rem;
+}
+
+.displayName {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+}
+
+.hint {
+  font-size: 0.95rem;
+  color: #666;
+  margin: 0;
+}
+
+.dataNote {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #555;
+  margin: 0;
+}
+
+.about {
+  font-size: 1rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.logout {
+  padding: 12px 24px;
+  background: var(--paper);
+  border: 4px solid var(--bold-red);
+  color: var(--bold-red);
+  font-size: 1.1rem;
+  margin-top: 8px;
+}
+
+.logout:hover {
+  background: var(--blush);
+}
+
+@media (max-width: 768px) {
+  .page h1 {
+    font-size: clamp(1.2rem, 9vw, 1.6rem);
+  }
+
+  .card h2 {
+    font-size: 1.1rem;
+  }
+
+  .displayName {
+    font-size: 2.2rem;
+  }
+
+  .hint {
+    font-size: 2rem;
+  }
+
+  .dataNote {
+    font-size: 2.2rem;
+    line-height: 1.6;
+  }
+
+  .about {
+    font-size: 2.2rem;
+    line-height: 1.6;
+  }
+
+  .logout {
+    font-size: 2.2rem;
+    padding: 14px 26px;
+    min-height: 58px;
+  }
+}

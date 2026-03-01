@@ -1,0 +1,317 @@
+.page {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 16px;
+  font-size: 1rem;
+  color: var(--bold-red);
+}
+
+.back:hover {
+  text-decoration: underline;
+}
+
+.card {
+  position: relative;
+  padding: 28px 28px 28px 48px;
+  background: var(--paper);
+  border: 4px solid var(--bold-red);
+  box-shadow: 6px 6px 0 var(--blush);
+  min-height: 420px;
+  background-image: repeating-linear-gradient(
+    transparent,
+    transparent 27px,
+    rgba(205, 42, 43, 0.07) 27px,
+    rgba(205, 42, 43, 0.07) 28px
+  );
+}
+
+/* Mobile: sticky note with folded corner */
+@media (max-width: 768px) {
+  .card {
+    background: var(--blush);
+    border: none;
+    box-shadow:
+      2px 2px 8px rgba(0, 0, 0, 0.1),
+      -1px -1px 0 rgba(255, 255, 255, 0.5) inset;
+    padding: 24px 24px 40px 24px;
+    overflow: hidden;
+    background-image: repeating-linear-gradient(
+      transparent,
+      transparent 27px,
+      rgba(205, 42, 43, 0.06) 27px,
+      rgba(205, 42, 43, 0.06) 28px
+    );
+  }
+
+  .card::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 0 0 36px 36px;
+    border-color: transparent transparent rgba(0, 0, 0, 0.12) transparent;
+    z-index: 0;
+  }
+
+  .card::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 0 0 34px 34px;
+    border-color: transparent transparent var(--paper-dark) transparent;
+    z-index: 1;
+  }
+
+  .card > * {
+    position: relative;
+    z-index: 2;
+  }
+}
+
+.bookmark {
+  position: absolute;
+  top: 0;
+  right: 24px;
+  width: 24px;
+  height: 48px;
+  background: var(--bubblegum);
+  border: 2px solid var(--bold-red);
+  border-top: none;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 90%, 0 100%);
+}
+
+.actionsBar {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: flex;
+  gap: 8px;
+}
+
+.iconBtn {
+  background: none;
+  border: none;
+  color: var(--bold-red);
+  cursor: pointer;
+  padding: 4px;
+}
+
+.iconBtn:hover {
+  color: var(--bubblegum);
+}
+
+.pageDate {
+  display: block;
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 12px;
+}
+
+.title {
+  margin: 0 0 8px;
+  font-size: 0.65rem;
+  padding-right: 80px;
+}
+
+.mood {
+  font-size: 1rem;
+  color: var(--bubblegum);
+  margin: 0 0 16px;
+}
+
+.body {
+  font-size: 1.15rem;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  margin-bottom: 16px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.tag {
+  padding: 4px 10px;
+  background: var(--blush);
+  border: 2px solid var(--bold-red);
+  font-size: 0.9rem;
+}
+
+.date {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.editForm {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.editTitle {
+  padding: 10px 12px;
+  border: 4px solid var(--blush);
+  font-size: 1rem;
+}
+
+.editBody {
+  padding: 10px 12px;
+  border: 4px solid var(--blush);
+  font-size: 1.1rem;
+  resize: vertical;
+  min-height: 200px;
+}
+
+.editTitle:focus,
+.editBody:focus {
+  outline: none;
+  border-color: var(--bold-red);
+}
+
+.editActions {
+  display: flex;
+  gap: 12px;
+}
+
+.saveBtn {
+  padding: 10px 20px;
+  background: var(--bubblegum);
+  border: 4px solid var(--bold-red);
+  font-size: 1rem;
+}
+
+.cancelBtn {
+  padding: 10px 20px;
+  background: var(--paper);
+  border: 4px solid var(--blush);
+  font-size: 1rem;
+}
+
+.entryPhoto {
+  margin-bottom: 16px;
+}
+
+.polaroidDisplay {
+  position: relative;
+  display: inline-block;
+  max-width: 200px;
+  padding: 6px 6px 24px;
+  background: var(--paper);
+  border: 4px solid var(--bold-red);
+  box-shadow: 4px 4px 0 var(--blush);
+}
+
+.polaroidPhotoWrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: var(--paper-dark);
+}
+
+.polaroidPhotoWrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.polaroidPhotoWrap .tintOverlay {
+  position: absolute;
+  inset: 0;
+  background: var(--tint, #F897A8);
+  opacity: var(--tint-opacity, 0.3);
+  pointer-events: none;
+}
+
+.polaroidPhotoWrap .duotoneOverlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.polaroidSticker {
+  position: absolute;
+  bottom: 6px;
+  right: 6px;
+  padding: 2px 6px;
+  background: var(--bubblegum);
+  border: 2px solid var(--bold-red);
+  font-family: var(--font-pixel);
+  font-size: 0.35rem;
+  transform: rotate(-5deg);
+}
+
+@media (max-width: 768px) {
+  .back {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+  }
+
+  .card {
+    padding: 24px 20px 24px 40px;
+  }
+
+  .pageDate {
+    font-size: 2rem;
+    margin-bottom: 14px;
+  }
+
+  .title {
+    font-size: clamp(1.1rem, 8vw, 1.4rem);
+    margin-bottom: 10px;
+  }
+
+  .mood {
+    font-size: 2.2rem;
+    margin-bottom: 18px;
+  }
+
+  .body {
+    font-size: 2.2rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+
+  .tag {
+    font-size: 2rem;
+    padding: 8px 14px;
+  }
+
+  .date {
+    font-size: 2rem;
+  }
+
+  .editTitle {
+    font-size: 2.2rem;
+    padding: 14px 16px;
+  }
+
+  .editBody {
+    font-size: 2.2rem;
+    min-height: 260px;
+    padding: 14px 16px;
+    line-height: 1.6;
+  }
+
+  .saveBtn,
+  .cancelBtn {
+    font-size: 2rem;
+    padding: 14px 22px;
+  }
+}

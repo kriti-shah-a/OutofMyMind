@@ -1,0 +1,184 @@
+.page {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.greeting {
+  margin-bottom: 24px;
+}
+
+.greeting h1 {
+  margin: 0 0 4px;
+}
+
+.sub {
+  font-size: 1.1rem;
+  color: #666;
+  margin: 0;
+}
+
+.streakCard {
+  position: relative;
+  padding: 20px 24px;
+  background: linear-gradient(135deg, var(--peach) 0%, var(--blush) 100%);
+  border: 4px solid var(--bold-red);
+  margin-bottom: 24px;
+  box-shadow: 4px 4px 0 var(--coral);
+}
+
+.streakContent {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.streakIcon {
+  color: var(--bold-red);
+}
+
+.streakNumber {
+  font-family: var(--font-pixel);
+  font-size: 0.7rem;
+  color: var(--bold-red);
+}
+
+.streakLabel {
+  font-size: 1.1rem;
+  margin-left: 4px;
+}
+
+.best {
+  margin-left: auto;
+  font-size: 0.95rem;
+  color: #666;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 24px 16px;
+  background: var(--paper);
+  border: 4px solid var(--bold-red);
+  box-shadow: 4px 4px 0 var(--blush);
+  color: #333;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.tile:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 6px 8px 0 var(--coral);
+}
+
+.tile:nth-child(1) { --tile-accent: var(--bubblegum); }
+.tile:nth-child(2) { --tile-accent: var(--coral); }
+.tile:nth-child(3) { --tile-accent: var(--mint); }
+.tile:nth-child(4) { --tile-accent: var(--lavender); }
+.tile:nth-child(5) { --tile-accent: var(--sage); }
+.tile svg { color: var(--tile-accent, var(--bubblegum)); }
+
+.tileTitle {
+  font-family: var(--font-pixel);
+  font-size: 0.45rem;
+  color: var(--bold-red);
+}
+
+.tileCount {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.recent h2 {
+  margin: 0 0 12px;
+  font-size: 0.6rem;
+}
+
+.recentList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.recentList li {
+  margin-bottom: 8px;
+}
+
+.recentLink {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 14px;
+  background: var(--paper);
+  border: 2px solid var(--blush);
+  color: #333;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.recentLink:hover {
+  border-color: var(--bold-red);
+  background: var(--blush);
+}
+
+.recentTitle {
+  font-size: 1rem;
+}
+
+.recentDate {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  .greeting h1 {
+    font-size: clamp(1.2rem, 9vw, 1.6rem);
+  }
+
+  .sub {
+    font-size: 2.2rem;
+  }
+
+  .streakCard {
+    padding: 22px 20px;
+  }
+
+  .streakNumber {
+    font-size: 1.2rem;
+  }
+
+  .streakLabel {
+    font-size: 2.2rem;
+  }
+
+  .best {
+    font-size: 2rem;
+  }
+
+  .tileTitle {
+    font-size: 1rem;
+  }
+
+  .tileCount {
+    font-size: 2rem;
+  }
+
+  .recent h2 {
+    font-size: 1.1rem;
+  }
+
+  .recentTitle {
+    font-size: 2.2rem;
+  }
+
+  .recentDate {
+    font-size: 2rem;
+  }
+}
